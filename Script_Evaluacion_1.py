@@ -1,0 +1,8 @@
+print("Por favor, ingrese la siguiente información:")
+nombre = input("Nombres:")
+lastName = input("Apellidos:")
+seccion = input("Sección:")
+sede = input("Sede:")
+print("")
+print("Usuario", nombre , lastName , "de la Sección ", seccion , "ha iniciado sesión en la sede " , sede)
+print("\n-------------------------------------------")

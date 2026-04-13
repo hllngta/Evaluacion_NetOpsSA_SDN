@@ -1,0 +1,6 @@
+print("\n-------------------------------------------")
+print("NetOps Regional S.A. - Auditoría de Red")
+print("Script desarrollado por:")
+print("Héctor Moisés Araujo Bastidas")
+print("Héctor Santiago Orellana Gacitua")
+print("")
